@@ -31,6 +31,9 @@
   <DonateLink>https://buymeacoffee.com/mmenanno</DonateLink>
   <Requires/>
   <Changes><![CDATA[
+### v1.16.15 - 2027-01-02
+- Dependency updates, including the SQLite gem (bundled SQLite 3.55.0). No change to how the bridge works.
+
 ### v1.16.14 - 2026-12-28
 - Security: Puma bumped from 8.2.0 to 8.2.1, which stops a client sending very small chunked request bodies from stalling the web server (GHSA-g9rf-rjhq-wqqj). Update the container to get the fix.
 
@@ -43,9 +46,6 @@
 
 ### v1.16.8 - 2026-10-29
 - Fix: Matrix `429 M_LIMIT_EXCEEDED` sync responses no longer post a "Sync loop crashed" alert to `#app-status` and a "Sync recovered" notice to `#app-logs` on every occurrence. Rate limits are retried with the same backoff as server errors, and an alert only fires if the limit outlasts the full backoff.
-
-### v1.16.7 - 2026-10-23
-- Ruby bumped from 4.0.6 to 4.0.7, with Bundler and all gems updated to their latest versions.
 
 Full history: https://github.com/mmenanno/reddit_chat_bridge/blob/main/CHANGELOG.md
   ]]></Changes>
